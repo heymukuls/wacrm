@@ -243,15 +243,35 @@ html[data-theme="rose"] {
     @apply font-sans;
   }
 }
-
-/* Prakash Store Dark UI + Forest Green (#083928) & Lime (#bdeb69) Accent */
-.dark {
-  --primary: 159 75% 22%;
-  --primary-foreground: 81 76% 67%;
-  --ring: 81 76% 67%;
+/* Prakash Stores Clean Dark UI + Solid Dropdown + Green/Lime Accent */
+:root, .dark {
+  --primary: #14532d;
+  --primary-foreground: #bdeb69;
+  --ring: #bdeb69;
+  --popover: #111318;
+  --popover-foreground: #f8fafc;
 }
-.light {
-  --primary: 159 75% 13%;
-  --primary-foreground: 81 76% 67%;
-  --ring: 159 75% 13%;
+
+/* Force solid dark background on Radix/Shadcn dropdowns & dialogs */
+[data-radix-popper-content-wrapper] > div,
+[role="menu"],
+[role="dialog"] {
+  background-color: #111318 !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(189, 235, 105, 0.22) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65) !important;
+}
+
+/* Keep "M" avatar circle highlighted in Prakash green & lime */
+header button .rounded-full,
+header .rounded-full {
+  background-color: #083928 !important;
+  color: #bdeb69 !important;
+  border: 1px solid #bdeb69 !important;
+}
+
+/* Hide the dark/light theme toggle icon button in header */
+header button:has(svg.lucide-sun),
+header button:has(svg.lucide-moon) {
+  display: none !important;
 }
