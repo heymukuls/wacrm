@@ -291,3 +291,20 @@ html[data-theme="rose"] {
 [class*="text-purple-"], [class*="text-violet-"], [class*="text-indigo-"] {
   color: #083928 !important;
 }
+
+/* Make ALL text inside profile dropdown (including Mukul Sharma & email header) crisp white */
+[data-radix-popper-content-wrapper] > div *,
+[data-radix-menu-content] *,
+[role="menu"] * {
+  color: #ffffff !important;
+}
+[data-radix-popper-content-wrapper] > div [role="menuitem"]:hover,
+[data-radix-popper-content-wrapper] > div [role="menuitem"][data-highlighted],
+[data-radix-popper-content-wrapper] > div [role="menuitem"]:hover *,
+[data-radix-popper-content-wrapper] > div [role="menuitem"][data-highlighted] *,
+[role="menu"] [role="menuitem"]:hover,
+[role="menu"] [role="menuitem"][data-highlighted],
+[role="menu"] [role="menuitem"]:hover *,
+[role="menu"] [role="menuitem"][data-highlighted] * {
+  color: #000000 !important;
+}
