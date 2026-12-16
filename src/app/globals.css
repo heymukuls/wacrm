@@ -243,14 +243,15 @@ html[data-theme="rose"] {
     @apply font-sans;
   }
 }
-/* Prakash Store Branding: #083928 Green Accent + High-Contrast White Text Dropdown */
+
+/* Prakash Store Branding: #083928 Green + #bdeb69 Lime + Clean Dropdown Hover */
 :root, .dark, .light {
   --primary: #083928;
   --primary-foreground: #bdeb69;
-  --ring: #bdeb69;
+  --ring: #083928;
 }
 
-/* Force profile dropdown & menus to solid dark background with crisp white text */
+/* Dropdown menu: solid dark background with white text, and BLACK text on hover */
 [data-radix-popper-content-wrapper] > div,
 [data-radix-menu-content],
 [role="menu"] {
@@ -259,22 +260,34 @@ html[data-theme="rose"] {
   border: 1px solid rgba(189, 235, 105, 0.25) !important;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75) !important;
 }
-[data-radix-popper-content-wrapper] > div *,
-[data-radix-menu-content] *,
-[role="menu"] * {
+[data-radix-popper-content-wrapper] > div [role="menuitem"],
+[role="menu"] [role="menuitem"] {
   color: #ffffff !important;
 }
-[data-radix-popper-content-wrapper] > div .text-muted-foreground,
-[role="menu"] .text-muted-foreground {
-  color: #bdeb69 !important;
+[data-radix-popper-content-wrapper] > div [role="menuitem"]:hover,
+[data-radix-popper-content-wrapper] > div [role="menuitem"][data-highlighted],
+[role="menu"] [role="menuitem"]:hover,
+[role="menu"] [role="menuitem"][data-highlighted] {
+  background-color: #bdeb69 !important;
+  color: #000000 !important;
+}
+[data-radix-popper-content-wrapper] > div [role="menuitem"]:hover *,
+[data-radix-popper-content-wrapper] > div [role="menuitem"][data-highlighted] *,
+[role="menu"] [role="menuitem"]:hover *,
+[role="menu"] [role="menuitem"][data-highlighted] * {
+  color: #000000 !important;
 }
 
-/* Replace purple buttons/badges with #083928 green & #bdeb69 lime text */
+/* Replace all remaining purple sidebar highlights & "M" avatar badges with Prakash Green */
 .bg-primary {
   background-color: #083928 !important;
   color: #bdeb69 !important;
-  border: 1px solid rgba(189, 235, 105, 0.35) !important;
 }
-.bg-primary:hover {
-  background-color: #0c4d36 !important;
+.bg-primary\/10, .bg-primary\/15, .bg-primary\/20,
+[class*="bg-purple-"], [class*="bg-violet-"], [class*="bg-indigo-"] {
+  background-color: rgba(8, 57, 40, 0.14) !important;
+}
+.text-primary,
+[class*="text-purple-"], [class*="text-violet-"], [class*="text-indigo-"] {
+  color: #083928 !important;
 }
