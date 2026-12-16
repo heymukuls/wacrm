@@ -976,7 +976,7 @@ export function MessageThread({
   if (!conversation || !contact) {
     return (
       <div className={cn("flex flex-1 flex-col items-center justify-center", DOODLE_BG_CLASSES)}>
-        <img src="/logo.png" alt="Prakash Chat Support" className="h-9 w-9 rounded-lg object-cover border border-[#083928]/20" />
+        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#083928]/10 text-[#083928]"><MessageSquare className="h-6 w-6" /></div>
         <h3 className="mt-4 text-sm font-medium text-muted-foreground">
           {t("selectConversation")}
         </h3>
