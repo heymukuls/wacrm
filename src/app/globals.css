@@ -243,35 +243,38 @@ html[data-theme="rose"] {
     @apply font-sans;
   }
 }
-/* Prakash Stores Clean Dark UI + Solid Dropdown + Green/Lime Accent */
-:root, .dark {
-  --primary: #14532d;
+/* Prakash Store Branding: #083928 Green Accent + High-Contrast White Text Dropdown */
+:root, .dark, .light {
+  --primary: #083928;
   --primary-foreground: #bdeb69;
   --ring: #bdeb69;
-  --popover: #111318;
-  --popover-foreground: #f8fafc;
 }
 
-/* Force solid dark background on Radix/Shadcn dropdowns & dialogs */
+/* Force profile dropdown & menus to solid dark background with crisp white text */
 [data-radix-popper-content-wrapper] > div,
-[role="menu"],
-[role="dialog"] {
+[data-radix-menu-content],
+[role="menu"] {
   background-color: #111318 !important;
-  color: #f8fafc !important;
-  border: 1px solid rgba(189, 235, 105, 0.22) !important;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(189, 235, 105, 0.25) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75) !important;
+}
+[data-radix-popper-content-wrapper] > div *,
+[data-radix-menu-content] *,
+[role="menu"] * {
+  color: #ffffff !important;
+}
+[data-radix-popper-content-wrapper] > div .text-muted-foreground,
+[role="menu"] .text-muted-foreground {
+  color: #bdeb69 !important;
 }
 
-/* Keep "M" avatar circle highlighted in Prakash green & lime */
-header button .rounded-full,
-header .rounded-full {
+/* Replace purple buttons/badges with #083928 green & #bdeb69 lime text */
+.bg-primary {
   background-color: #083928 !important;
   color: #bdeb69 !important;
-  border: 1px solid #bdeb69 !important;
+  border: 1px solid rgba(189, 235, 105, 0.35) !important;
 }
-
-/* Hide the dark/light theme toggle icon button in header */
-header button:has(svg.lucide-sun),
-header button:has(svg.lucide-moon) {
-  display: none !important;
+.bg-primary:hover {
+  background-color: #0c4d36 !important;
 }
