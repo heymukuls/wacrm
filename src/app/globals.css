@@ -243,27 +243,15 @@ html[data-theme="rose"] {
     @apply font-sans;
   }
 }
-/* Prakash Store White + Forest Green (#083928) + Lime (#bdeb69) Theme Override */
-:root, .light, .dark {
-  --background: 0 0% 100% !important;
-  --foreground: 159 75% 10% !important;
-  --card: 0 0% 100% !important;
-  --card-foreground: 159 75% 10% !important;
-  --popover: 0 0% 100% !important;
-  --popover-foreground: 159 75% 10% !important;
-  --primary: 159 75% 13% !important;
-  --primary-foreground: 81 76% 67% !important;
-  --secondary: 81 76% 67% !important;
-  --secondary-foreground: 159 75% 13% !important;
-  --muted: 150 15% 96% !important;
-  --muted-foreground: 159 25% 38% !important;
-  --accent: 81 76% 67% !important;
-  --accent-foreground: 159 75% 13% !important;
-  --border: 150 15% 88% !important;
-  --input: 150 15% 88% !important;
-  --ring: 159 75% 13% !important;
+
+/* Prakash Store Dark UI + Forest Green (#083928) & Lime (#bdeb69) Accent */
+.dark {
+  --primary: 159 75% 22%;
+  --primary-foreground: 81 76% 67%;
+  --ring: 81 76% 67%;
 }
-body {
-  background-color: #ffffff !important;
-  color: #083928 !important;
+.light {
+  --primary: 159 75% 13%;
+  --primary-foreground: 81 76% 67%;
+  --ring: 159 75% 13%;
 }
