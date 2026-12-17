@@ -244,11 +244,11 @@ html[data-theme="rose"] {
   }
 }
 
-/* Prakash Store Branding: #083928 Green + #bdeb69 Lime + Clean Dropdown Hover */
+/* Prakash Store Branding: #087653 Green + #066346 Lime + Clean Dropdown Hover */
 :root, .dark, .light {
-  --primary: #083928;
-  --primary-foreground: #bdeb69;
-  --ring: #083928;
+  --primary: #087653;
+  --primary-foreground: #066346;
+  --ring: #087653;
 }
 
 /* Dropdown menu: solid dark background with white text, and BLACK text on hover */
@@ -268,7 +268,7 @@ html[data-theme="rose"] {
 [data-radix-popper-content-wrapper] > div [role="menuitem"][data-highlighted],
 [role="menu"] [role="menuitem"]:hover,
 [role="menu"] [role="menuitem"][data-highlighted] {
-  background-color: #bdeb69 !important;
+  background-color: #066346 !important;
   color: #000000 !important;
 }
 [data-radix-popper-content-wrapper] > div [role="menuitem"]:hover *,
@@ -280,8 +280,8 @@ html[data-theme="rose"] {
 
 /* Replace all remaining purple sidebar highlights & "M" avatar badges with Prakash Green */
 .bg-primary {
-  background-color: #083928 !important;
-  color: #bdeb69 !important;
+  background-color: #087653 !important;
+  color: #066346 !important;
 }
 .bg-primary\/10, .bg-primary\/15, .bg-primary\/20,
 [class*="bg-purple-"], [class*="bg-violet-"], [class*="bg-indigo-"] {
@@ -289,7 +289,7 @@ html[data-theme="rose"] {
 }
 .text-primary,
 [class*="text-purple-"], [class*="text-violet-"], [class*="text-indigo-"] {
-  color: #083928 !important;
+  color: #087653 !important;
 }
 
 /* Make ALL text inside profile dropdown (including Mukul Sharma & email header) crisp white */
@@ -307,4 +307,11 @@ html[data-theme="rose"] {
 [role="menu"] [role="menuitem"]:hover *,
 [role="menu"] [role="menuitem"][data-highlighted] * {
   color: #000000 !important;
+}
+
+/* Client Branding Override */
+:root, .dark, .light {
+  --primary: #087653;
+  --primary-foreground: #066346;
+  --ring: #087653;
 }
